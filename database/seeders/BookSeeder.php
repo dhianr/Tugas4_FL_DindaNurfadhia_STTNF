@@ -14,45 +14,55 @@ class BookSeeder extends Seeder
     public function run(): void
     {
         Book::create([
-            'name' => 'Bumi Manusia',
+            'title' => 'Bumi Manusia',
             'description' => ' Javanese student struggles against Dutch colonial social structures.',
-            'price'=> '112000',
-            'stock' => '50',
-            'cover_photo' => 'bumi_manusia.jpg'
-        ]);
+            'price'=> 112000,
+            'stock' => 50,
+            'cover_photo' => 'bumi_manusia.jpg',
+            'genre_id'  => 4,
+            'author_id' => 2,
+            ]);
 
         Book::create([
-            'name' => 'Crime and Punishment',
+            'title' => 'Crime and Punishment',
             'description' => 'A deep dive into the mental anguish and moral dilemmas of Rodion Raskolnikov.',
-            'price'=> '115000',
-            'stock' => '20',
-            'cover_photo' => 'crime.jpg'
-        ]);
+            'price'=> 115000,
+            'stock' => 20,
+            'cover_photo' => 'crime.jpg',
+            'genre_id'  => 5,
+            'author_id' => 3,
+            ]);
 
         Book::create([
-            'name' => 'The Black Cat',
+            'title' => 'The Black Cat',
             'description' => 'A chilling tale of guilt, superstition, and the psychological descent into madness.',
-            'price'=> '99000',
-            'stock' => '6',
-            'cover_photo' => 'blackcat.jpg'
-        ]);
+            'price'=> 99000,
+            'stock' => 6,
+            'cover_photo' => 'blackcat.jpg',
+            'genre_id'  => 5,
+            'author_id' => 4,
+            ]);
 
         Book::create([
-            'name' => 'Bumi Series',
+            'title' => 'Bumi Series',
             'description' => 'A teenager with special powers who enters another world and embarks on an exciting adventure.',
-            'price'=> '78000',
-            'stock' => '40',
-            'cover_photo' => 'bumi.jpg'
-        ]);
+            'price'=> 78000,
+            'stock' => 40,
+            'cover_photo' => 'bumi.jpg',
+            'genre_id'  => 3,
+            'author_id' => 5,
+            ]);
 
 
         Book::create([
-            'name' => 'Laut Bercerita',
+            'title' => 'Laut Bercerita',
             'description' => 'A haunting tale of student activists during the Indonesian New Orba era.',
-            'price'=> '168000',
-            'stock' => '30',
-            'cover_photo' => 'lautbercerita.jpg'
-        ]);
+            'price'=> 168000,
+            'stock' => 30,
+            'cover_photo' => 'lautbercerita.jpg',
+            'genre_id'  => 1,
+            'author_id' => 1,
+            ]);
         
     }
 }
